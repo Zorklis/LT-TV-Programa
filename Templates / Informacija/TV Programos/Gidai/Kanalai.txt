@@ -35,7 +35,8 @@ Nicktoons -
 Pingviniukas - https://kis.lt/chanels/pingviniukas/
 Pūkas-TV - hasn't been updated since 2023.
 Roventa - 
-SPORT1 - http://www.sport1.lt/tv-programa
+SPORT1 - https://sport1.lt/tv-programa
+SPORT2 - https://sport1.lt/tv-programa?kanalas=sport2
 Seimas tiesiogiai - https://www.lrs.lt/sip/portal.show?p_r=35421&p_k=1
 Smartzone - 
 TV Aidas - 
